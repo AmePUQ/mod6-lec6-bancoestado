@@ -1,0 +1,54 @@
+[
+  {
+    "rutCliente": "11111111-1",
+    "nombre": "Juan Perez",
+    "cuentaRut": {
+      "numero": "12345678",
+      "saldo": 50000
+    },
+    "cuentasAhorro": [
+      {
+        "numero": "AH001",
+        "saldo": 100000
+      },
+      {
+        "numero": "AH002",
+        "saldo": 200000
+      }
+    ]
+  },
+  {
+    "rutCliente": "33333333-3",
+    "nombre": "Pedro Ramirez",
+    "cuentaRut": null,
+    "cuentasAhorro": [
+      {
+        "numero": "AH004",
+        "saldo": 300000
+      }
+    ]
+  },
+  {
+    "rutCliente": "44444444-4",
+    "nombre": "Ana Soto",
+    "cuentaRut": {
+      "numero": "44440000",
+      "saldo": 60000
+    },
+    "cuentasAhorro": []
+  },
+  {
+    "rutCliente": "66666666-6",
+    "nombre": "Diego Torres",
+    "cuentaRut": {
+      "numero": "66660000",
+      "saldo": 80000
+    },
+    "cuentasAhorro": [
+      {
+        "numero": "AH006",
+        "saldo": 250000
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "mod6-lec6-bancoestado",
+  "version": "1.0.0",
+  "description": "Aplicación Node Express para administrar clientes y cuentas BancoEstado",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "America Pizarro",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

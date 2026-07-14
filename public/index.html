@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BancoEstado - Clientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Administración de Clientes BancoEstado</h1>
+
+    <section>
+        <h2>Listados</h2>
+        <button id="btnListarClientes">Listar todos los clientes</button>
+        <button id="btnListarCuentaRut">Listar clientes con cuenta RUT</button>
+    </section>
+
+    <section>
+        <h2>Agregar cliente nuevo + Cuenta RUT</h2>
+        <form id="formClienteRut">
+            <input type="text" id="rutClienteRut" placeholder="RUT cliente" required>
+            <input type="text" id="nombreClienteRut" placeholder="Nombre cliente" required>
+            <input type="text" id="numeroCuentaRut" placeholder="Número cuenta RUT" required>
+            <input type="number" id="saldoCuentaRut" placeholder="Saldo" required>
+            <button type="submit">Agregar cliente con cuenta RUT</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Agregar cliente nuevo + Cuenta de AHORRO</h2>
+        <form id="formClienteAhorro">
+            <input type="text" id="rutClienteAhorro" placeholder="RUT cliente" required>
+            <input type="text" id="nombreClienteAhorro" placeholder="Nombre cliente" required>
+            <input type="text" id="numeroCuentaAhorro" placeholder="Número cuenta ahorro" required>
+            <input type="number" id="saldoCuentaAhorro" placeholder="Saldo" required>
+            <button type="submit">Agregar cliente con cuenta de ahorro</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Agregar cuenta a cliente existente</h2>
+
+        <form id="formAgregarCuentaRut">
+            <h3>Agregar cuenta RUT</h3>
+            <input type="text" id="rutExistenteRut" placeholder="RUT cliente existente" required>
+            <input type="text" id="numeroNuevaCuentaRut" placeholder="Número cuenta RUT" required>
+            <input type="number" id="saldoNuevaCuentaRut" placeholder="Saldo" required>
+            <button type="submit">Agregar cuenta RUT</button>
+        </form>
+
+        <form id="formAgregarCuentaAhorro">
+            <h3>Agregar cuenta de ahorro</h3>
+            <input type="text" id="rutExistenteAhorro" placeholder="RUT cliente existente" required>
+            <input type="text" id="numeroNuevaCuentaAhorro" placeholder="Número cuenta ahorro" required>
+            <input type="number" id="saldoNuevaCuentaAhorro" placeholder="Saldo" required>
+            <button type="submit">Agregar cuenta de ahorro</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Eliminar</h2>
+
+        <form id="formEliminarCliente">
+            <h3>Eliminar cliente y todas sus cuentas</h3>
+            <input type="text" id="rutEliminarCliente" placeholder="RUT cliente" required>
+            <button type="submit">Eliminar cliente</button>
+        </form>
+
+        <form id="formEliminarCuentaRut">
+            <h3>Eliminar cuenta RUT</h3>
+            <input type="text" id="rutEliminarCuentaRut" placeholder="RUT cliente" required>
+            <button type="submit">Eliminar cuenta RUT</button>
+        </form>
+
+        <form id="formEliminarCuentaAhorro">
+            <h3>Eliminar cuenta de ahorro</h3>
+            <input type="text" id="rutEliminarCuentaAhorro" placeholder="RUT cliente" required>
+            <input type="text" id="numeroEliminarCuentaAhorro" placeholder="Número cuenta ahorro" required>
+            <button type="submit">Eliminar cuenta de ahorro</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Resultado</h2>
+        <div id="resultado"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
